@@ -1,0 +1,11 @@
+/* One warm accent; everything else is Starlight's default. */
+:root {
+  --sl-color-accent-low: #3b1d0c;
+  --sl-color-accent: #f27323;
+  --sl-color-accent-high: #ffd9c2;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #ffe6d6;
+  --sl-color-accent: #c2540f;
+  --sl-color-accent-high: #5a2604;
+}

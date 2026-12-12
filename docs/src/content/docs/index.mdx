@@ -1,0 +1,34 @@
+---
+title: Sync fixes
+description: Two ReVanced patches that make Sync for Reddit open galleries and load more comments again after Reddit’s October 2026 API change.
+template: splash
+hero:
+  tagline: Two ReVanced patches that make Sync for Reddit open galleries and load more comments again, after Reddit blocked third-party apps from three API endpoints in October 2026.
+  actions:
+    - text: Install
+      link: /revanced-sync-fixes/start/install/
+      icon: right-arrow
+    - text: What changed at Reddit
+      link: /revanced-sync-fixes/understand/what-changed/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid>
+  <Card title="Fix Reddit galleries" icon="seti:image">
+    Galleries open again instead of “Error loading album”. Sync loads the post from `/comments`, which carries the same image list.
+  </Card>
+  <Card title="Fix load more comments" icon="comment">
+    “View more” works again instead of “Error loading more comments”. Sync loads the thread under that row and keeps the comments it stood for.
+  </Card>
+</CardGrid>
+
+For **Sync for Reddit v23.06.30-13:39**, free and Pro, patched with the official ReVanced patches. Each patch checks the code it changes and stops rather than patch the wrong place.
+
+<CardGrid>
+  <LinkCard title="Install" description="Add the bundle to ReVanced Manager and patch Sync again." href="/revanced-sync-fixes/start/install/" />
+  <LinkCard title="Something went wrong" description="A patch that won’t apply, a crash on galleries, a CLI that can’t sign." href="/revanced-sync-fixes/guides/troubleshooting/" />
+  <LinkCard title="Known limits" description="500 comments per request, deep replies, awards." href="/revanced-sync-fixes/understand/known-limits/" />
+  <LinkCard title="Build it yourself" description="One script, a JDK and curl; no Gradle." href="/revanced-sync-fixes/developers/build/" />
+</CardGrid>

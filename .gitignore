@@ -2,3 +2,7 @@
 /build/
 # Compilers downloaded by build.sh
 /.tools/
+# Docs site (docs/)
+/docs/node_modules/
+/docs/dist/
+/docs/.astro/

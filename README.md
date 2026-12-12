@@ -1,6 +1,7 @@
 # Sync fixes
 
 [![Build](https://github.com/Krokette/revanced-sync-fixes/actions/workflows/build.yml/badge.svg)](https://github.com/Krokette/revanced-sync-fixes/actions/workflows/build.yml)
+[![Docs](https://img.shields.io/badge/docs-krokette.github.io%2Frevanced--sync--fixes-f27323)](https://krokette.github.io/revanced-sync-fixes/)
 
 Two [ReVanced](https://revanced.app) patches that make **Sync for Reddit** work again after Reddit's API change of
 October 2026:
@@ -96,6 +97,12 @@ Run revanced-cli with an OpenJDK build such as Temurin. Oracle's JDK can't sign 
 | `extension/` | `SyncFixes.java`, the code the patches add to Sync |
 | `test/` | Tests of `SyncFixes` that run on a computer |
 | `bundles/stable.json` | The link ReVanced Manager follows to find the latest release |
+
+## Documentation
+
+The full guide is at **[krokette.github.io/revanced-sync-fixes](https://krokette.github.io/revanced-sync-fixes/)**:
+install and updates, troubleshooting, what changed at Reddit, security, how the patches hook into Sync, building,
+releasing and the project's decisions. Its source is in `docs/` (`npm run dev` there).
 
 ## Contributing
 
