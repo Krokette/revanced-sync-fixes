@@ -1,0 +1,20 @@
+{
+  "name": "sync-fixes-docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The documentation site of Sync fixes (Starlight). `npm run dev` serves it locally.",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "npm run check:patches && ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "gen:patches": "node scripts/patches-reference.mjs",
+    "check:patches": "node scripts/patches-reference.mjs --check"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.1",
+    "sharp": "0.35.6",
+    "starlight-links-validator": "0.27.2"
+  }
+}
